@@ -10,4 +10,4 @@ Website tĩnh giới thiệu **ADVTECH** — thiết kế, sản xuất tại x�
 - `styles.css` — Hệ thống giao diện responsive (Navy `#11223A`, Cream `#FAF8F4`, Burnt Orange `#C44816`).
 - `script.js` — Điều hướng, mô phỏng lộ trình QR SignaWay, lọc sản phẩm, modal chi tiết và xác thực form báo giá.
 - `assets/` — Biểu tượng `favicon.svg` và hình ảnh sản phẩm/xưởng sản xuất.
-- `CNAME`, `robots.txt`, `sitemap.xml` — Cấu hình triển khai GitHub Pages và SEO cho `advtech.ad.vn`.
+- `_headers`, `robots.txt`, `sitemap.xml` — Cấu hình bảo mật/cache trên Cloudflare Pages và SEO cho `advtech.ad.vn`.
